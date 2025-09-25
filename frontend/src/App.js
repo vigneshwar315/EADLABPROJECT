@@ -12,7 +12,7 @@ function App() {
   });
 
   const [message, setMessage] = useState(null);
-  const API = process.env.REACT_APP_API_URL || 'https://ead-project-jgrx.onrender.com';
+  const API = process.env.REACT_APP_API_URL || 'https://eadlabproject-3.onrender.com';
 
   // Handle text/select input changes
   const handleChange = (e) => {
